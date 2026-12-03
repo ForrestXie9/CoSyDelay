@@ -1,6 +1,6 @@
 # CoSyDelay: Cognitive Symbolic Regression for Traffic Delay Estimation
 
-CoSyDelay learns interpretable traffic-delay equations for signalized intersections. It combines LLM-guided symbolic regression, numerical coefficient calibration, and traffic-physics checks.
+CoSyDelay learns readable traffic-delay equations for signalized intersections. It combines LLM-guided symbolic regression, numerical coefficient calibration, and traffic-physics checks.
 
 ## Repository
 
